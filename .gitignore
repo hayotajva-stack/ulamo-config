@@ -1,0 +1,19 @@
+
+# B3 xavfsizlik: maxfiy fayllar, dumplar, log va tmp
+.env*
+!.env.example
+.dev.vars
+*.session
+*.session-journal
+cookies.txt
+*cookies*.txt
+*cookies*.json
+*.cookies
+*.jks
+*.keystore
+key.properties
+*.sql
+*.log
+logs/
+tmp/
+temp/
